@@ -64,5 +64,22 @@ The goal is to help businesses understand their customers better, create targete
 - Hierarchical clustering produced similar segments, validating results.  
 
 ---
+
+---
+
+## 🔮 Future Work  
+- Apply **DBSCAN** for density-based clustering.  
+- Use **PCA (Principal Component Analysis)** for dimensionality reduction.  
+- Integrate clustering insights into a business dashboard.  
+
+---
+
+## 👩‍💻 Author  
+Developed by **[Syeda Hayqa Gillani ]**  
+📧 Contact: hayqasyeda@gmail.com  
+🔗 GitHub: [Your Profile Link]  
+
+---
+
  
 
