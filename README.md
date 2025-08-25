@@ -77,7 +77,7 @@ The goal is to help businesses understand their customers better, create targete
 ## 👩‍💻 Author  
 Developed by **[Syeda Hayqa Gillani ]**  
 📧 Contact: hayqasyeda@gmail.com  
-🔗 GitHub: [Your Profile Link]  
+🔗 GitHub: [https://github.com/syedahayqagillan]  
 
 ---
 
